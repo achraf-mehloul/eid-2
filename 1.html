@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>عيد الفطر المبارك | تحفة روحية فاخرة</title>
+    <!-- Google Fonts: Tajawal + Amiri للفخامة العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(ellipse at 30% 20%, #0a0c16 0%, #030507 100%);
+            font-family: 'Tajawal', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* خلفية نجوم ديناميكية متلألئة */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(2px 2px at 15% 30%, rgba(255,215,0,0.4) 1px, transparent 1px),
+                radial-gradient(1.5px 1.5px at 72% 85%, rgba(255,200,100,0.35) 1px, transparent 1px),
+                radial-gradient(1px 1px at 45% 60%, rgba(255,180,80,0.3) 1px, transparent 1px),
+                radial-gradient(2px 2px at 88% 20%, rgba(212,175,55,0.4) 1px, transparent 1px);
+            background-size: 65px 65px, 80px 80px, 100px 100px, 120px 120px;
+            pointer-events: none;
+            z-index: 0;
+            animation: starsTwinkle 4s infinite alternate;
+        }
+
+        @keyframes starsTwinkle {
+            0% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* البطاقة الرئيسية - تصميم زجاجي فاخر */
+        .eid-masterpiece {
+            position: relative;
+            max-width: 860px;
+            width: 100%;
+            background: rgba(13, 17, 27, 0.75);
+            backdrop-filter: blur(12px);
+            border-radius: 72px;
+            box-shadow: 
+                0 45px 85px -25px rgba(0,0,0,0.6),
+                0 0 0 1px rgba(212, 175, 55, 0.35) inset,
+                0 0 0 3px rgba(255, 215, 120, 0.1) inset;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            z-index: 10;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+        }
+
+        .eid-masterpiece:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 55px 95px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(212, 175, 55, 0.5) inset;
+        }
+
+        /* زخرفة ذهبية متدرجة أنيقة */
+        .gold-border-top {
+            height: 6px;
+            background: linear-gradient(90deg, transparent, #d4af37, #f5e7b2, #e8bc6e, #d4af37, transparent);
+            width: 100%;
+        }
+
+        /* نقشات إسلامية خفيفة */
+        .ornament-pattern {
+            position: absolute;
+            top: 30px;
+            left: 20px;
+            right: 20px;
+            height: 60px;
+            pointer-events: none;
+            opacity: 0.15;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><path fill="none" stroke="%23d4af37" stroke-width="0.5" d="M10,10 L20,3 L30,10 L40,3 L50,10 L60,3 L70,10 L80,3 L90,10"/><circle cx="10" cy="10" r="1.5" fill="%23d4af37"/><circle cx="30" cy="10" r="1.5" fill="%23d4af37"/><circle cx="50" cy="10" r="1.5" fill="%23d4af37"/><circle cx="70" cy="10" r="1.5" fill="%23d4af37"/><circle cx="90" cy="10" r="1.5" fill="%23d4af37"/></svg>') repeat-x;
+            background-size: 60px 20px;
+        }
+
+        .card-inner {
+            padding: 2.2rem 2.5rem 2.8rem;
+            position: relative;
+        }
+
+        /* الهلال الفاخر */
+        .celestial {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.8rem;
+        }
+        .moon-glow {
+            font-size: 3.8rem;
+            color: #f3cf7a;
+            filter: drop-shadow(0 0 12px rgba(243, 207, 122, 0.6));
+            animation: moonPulse 3s ease-in-out infinite;
+        }
+        @keyframes moonPulse {
+            0%, 100% { filter: drop-shadow(0 0 8px rgba(243, 207, 122, 0.4)); transform: scale(1); }
+            50% { filter: drop-shadow(0 0 20px rgba(243, 207, 122, 0.8)); transform: scale(1.02); }
+        }
+        .star-group i {
+            font-size: 1.2rem;
+            margin: 0 0.2rem;
+            color: #f7d98c;
+            text-shadow: 0 0 5px rgba(247,217,140,0.5);
+        }
+
+        /* العنوان الرئيسي بخط أميري فخم */
+        .main-title {
+            font-family: 'Amiri', serif;
+            font-size: 3.8rem;
+            font-weight: 800;
+            text-align: center;
+            background: linear-gradient(135deg, #f7e5b5, #e9bc6e, #f7d48a, #e5b453);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -1px;
+            margin: 0.4rem 0 0.2rem;
+            text-shadow: 0 2px 15px rgba(0,0,0,0.4);
+        }
+
+        .arabic-phrase {
+            text-align: center;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #efcd86;
+            background: rgba(212, 175, 55, 0.12);
+            display: inline-block;
+            width: auto;
+            margin: 0.5rem auto 1.5rem;
+            padding: 0.5rem 2rem;
+            border-radius: 80px;
+            backdrop-filter: blur(8px);
+            border: 0.5px solid rgba(212, 175, 55, 0.5);
+            letter-spacing: 0.3px;
+        }
+
+        /* القسم الديني المركزي - جوهر التصميم */
+        .spiritual-core {
+            background: linear-gradient(135deg, rgba(20, 25, 40, 0.8), rgba(12, 16, 26, 0.9));
+            border-radius: 56px;
+            padding: 1.8rem 1.8rem;
+            margin: 1.2rem 0 2rem;
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,235,170,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .spiritual-core::before {
+            content: "﴿";
+            font-family: 'Amiri', serif;
+            font-size: 4rem;
+            position: absolute;
+            top: -20px;
+            right: -10px;
+            opacity: 0.08;
+            color: #d4af37;
+            pointer-events: none;
+        }
+        .spiritual-core::after {
+            content: "﴾";
+            font-family: 'Amiri', serif;
+            font-size: 4rem;
+            position: absolute;
+            bottom: -20px;
+            left: -10px;
+            opacity: 0.08;
+            color: #d4af37;
+        }
+
+        .main-dua {
+            font-size: 1.35rem;
+            line-height: 1.9;
+            color: #fef3dd;
+            font-weight: 500;
+            text-align: center;
+            font-family: 'Tajawal', sans-serif;
+        }
+        .main-dua i {
+            color: #e9bc6e;
+            margin: 0 0.3rem;
+        }
+        .quran-text {
+            text-align: center;
+            margin-top: 1.4rem;
+            padding-top: 1rem;
+            border-top: 1px dashed rgba(212, 175, 55, 0.4);
+            font-family: 'Amiri', serif;
+            font-size: 1.05rem;
+            color: #e2c282;
+            font-weight: 600;
+        }
+        .quran-text span {
+            font-size: 0.9rem;
+            color: #c7a55c;
+        }
+
+        /* شبكة الأقوال الراقية - بطاقات متطورة */
+        .blessings-collection {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.3rem;
+            margin: 2rem 0 1.8rem;
+        }
+
+        .bless-card {
+            background: rgba(18, 23, 35, 0.7);
+            backdrop-filter: blur(8px);
+            border-radius: 40px;
+            padding: 1.3rem 1.2rem;
+            transition: all 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            box-shadow: 0 8px 20px -8px rgba(0,0,0,0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        .bless-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #e9bc6e, transparent);
+            transform: translateX(-100%);
+            transition: transform 0.5s;
+        }
+        .bless-card:hover::before {
+            transform: translateX(100%);
+        }
+        .bless-card:hover {
+            transform: translateY(-6px);
+            background: rgba(28, 34, 48, 0.85);
+            border-color: rgba(212, 175, 55, 0.55);
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.5);
+        }
+        .card-icon {
+            font-size: 2.2rem;
+            color: #e6bc6e;
+            margin-bottom: 0.8rem;
+            display: inline-block;
+            background: rgba(212,175,55,0.12);
+            padding: 0.5rem;
+            border-radius: 30px;
+        }
+        .bless-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #f5dc9a;
+            margin-bottom: 0.6rem;
+        }
+        .bless-card p {
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: #e2d4b8;
+            line-height: 1.55;
+        }
+
+        /* زر تفاعل فاخر */
+        .eid-action {
+            display: flex;
+            justify-content: center;
+            margin: 1.3rem 0 1.5rem;
+        }
+        .golden-btn {
+            background: linear-gradient(115deg, #b8872e, #dba845, #ca973b);
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 100px;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #120e03;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 15px 28px -12px #2f220a;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #ffecb3;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+        }
+        .golden-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,210,0.4) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .golden-btn:hover::after {
+            opacity: 1;
+        }
+        .golden-btn:hover {
+            transform: scale(1.03);
+            background: linear-gradient(115deg, #d9a23f, #eebf64, #e2ae56);
+            box-shadow: 0 20px 32px -12px #5c3e12;
+            letter-spacing: 1px;
+        }
+        .golden-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* تذييل فاخر */
+        .luxury-footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            font-size: 0.85rem;
+            color: #cbad6e;
+            display: flex;
+            justify-content: center;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+            font-weight: 500;
+        }
+        .luxury-footer i {
+            margin-left: 6px;
+            color: #e2b15c;
+        }
+
+        /* استجابة ممتازة */
+        @media (max-width: 700px) {
+            .card-inner {
+                padding: 1.5rem 1.3rem 2rem;
+            }
+            .main-title {
+                font-size: 2.5rem;
+            }
+            .main-dua {
+                font-size: 1.1rem;
+                line-height: 1.7;
+            }
+            .blessings-collection {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .arabic-phrase {
+                font-size: 0.95rem;
+                padding: 0.3rem 1.2rem;
+            }
+            .moon-glow {
+                font-size: 2.8rem;
+            }
+            .golden-btn {
+                padding: 0.8rem 1.8rem;
+                font-size: 1rem;
+            }
+            .quran-text {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 2rem;
+            }
+            .spiritual-core {
+                padding: 1.2rem;
+            }
+            .bless-card p {
+                font-size: 0.85rem;
+            }
+        }
+
+        /* تأثيرات زخارف متطايرة عند النقر */
+        .floating-noor {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            font-size: 1.2rem;
+            animation: floatUp 2.2s ease-out forwards;
+        }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(0.5);
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(-120px) scale(1.2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="eid-masterpiece">
+    <div class="gold-border-top"></div>
+    <div class="ornament-pattern"></div>
+    <div class="card-inner">
+        <div class="celestial">
+            <i class="fas fa-moon moon-glow"></i>
+            <div class="star-group">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+        </div>
+
+        <h1 class="main-title">عيد الفطر المبارك</h1>
+        <div style="text-align: center;">
+            <div class="arabic-phrase">
+                <i class="fas fa-praying-hands"></i> أعاده الله علينا وعليكم باليمن والبركات <i class="fas fa-praying-hands"></i>
+            </div>
+        </div>
+
+        <!-- الروحانية والدين -->
+        <div class="spiritual-core">
+            <div class="main-dua">
+                <i class="fas fa-hand-sparkles"></i> اللهم تقبل منا الصيام والقيام، واجعلنا من عتقائك من النيران، 
+                واغفر لنا ولوالدينا ولجميع المسلمين <i class="fas fa-heart"></i>
+            </div>
+            <div class="quran-text">
+                <i class="fas fa-quran"></i> "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ" 
+                <span>— البقرة 185</span>
+            </div>
+        </div>
+
+        <!-- أقوال تهنئة ودينية فاخرة (4 بطاقات) -->
+        <div class="blessings-collection">
+            <div class="bless-card">
+                <div class="card-icon"><i class="fas fa-mosque"></i></div>
+                <h3>تقبل الله</h3>
+                <p>تقبل الله منا ومنكم صالح الأعمال، وجعلنا وإياكم ممن ينعمون بنظر الرحمة والمغفرة.</p>
+            </div>
+            <div class="bless-card">
+                <div class="card-icon"><i class="fas fa-dove"></i></div>
+                <h3>دعاء العيد</h3>
+                <p>اللهم أهل علينا العيد بالأمن والإيمان، والسلامة والإسلام، والعون على الصلاة والصيام.</p>
+            </div>
+            <div class="bless-card">
+                <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                <h3>رحمة وغفران</h3>
+                <p>أسأل الله العظيم أن يرزقكم فرحة العيد وطمأنينة القلب، وأن يعيد عليكم هذه الأيام بالخير.</p>
+            </div>
+            <div class="bless-card">
+                <div class="card-icon"><i class="fas fa-hands-clapping"></i></div>
+                <h3>كل عام وأنتم بخير</h3>
+                <p>جعل الله أيامكم كلها عيداً، وألبسكم لباس الصحة والعافية، وأسعدكم في الدارين.</p>
+            </div>
+        </div>
+
+        <!-- زر التهاني الديني -->
+        <div class="eid-action">
+            <button class="golden-btn" id="blessTrigger">
+                <i class="fas fa-gift"></i> نِداءُ التَّهْنِئَة <i class="fas fa-star-of-life"></i>
+            </button>
+        </div>
+
+        <div class="luxury-footer">
+            <span><i class="fas fa-spa"></i> عيد مبارك</span>
+            <span><i class="fas fa-hand-peace"></i> مِن عيدنا لكم أطيب الأماني</span>
+            <span><i class="fas fa-heart"></i> وَصَلَّى اللَّهُ عَلَى مُحَمَّد</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // مجموعة متطورة من التهاني الدينية والروحانية
+        const spiritualMessages = [
+            "🌙 تقبل الله صيامكم وقيامكم، وأعاد عليكم العيد بالخير واليُمْن والإيمان 🌙",
+            "✨ اللهم اجعل هذا العيد فاتحة خير ورحمة، واجمعنا بأحبابنا في ظل عرشك ✨",
+            "🕌 كل عام وأنتم إلى الله أقرب، عيد فطر مبارك، غفر الله لنا ولكم 🕌",
+            "🌸 أسأل الله أن يملأ قلبكم فرحاً، ويجعل أيامكم نعيماً، ويتقبل طاعاتكم 🌸",
+            "⭐️ جعل الله عيدكم مباركاً، وأسعد قلوبكم، وتقبل دعاءكم، وبلغكم ليلة القدر ⭐️",
+            "💫 تقبل الله منا ومنكم، وجعلنا وإياكم من الفائزين برضوانه والمنعم عليهم بجناته 💫",
+            "🕋 أعاده الله علينا وعليكم بالتقوى والإيمان، وأدام علينا نعمة الأمن والأمان 🕋",
+            "🌟 اللهم اجعلنا من عتقائك من النار، واجعل هذا العيد شفيعاً لنا يوم القيامة 🌟",
+            "🤲 أطيب التهاني بمناسبة حلول عيد الفطر، أعاننا الله وإياكم على صيام رمضان القادم 🤲",
+            "🌙 كل عام وأنتم بخير، رزقكم الله طاعة دائمة، وجمعنا وإياكم في الفردوس الأعلى 🌙"
+        ];
+
+        const btn = document.getElementById('blessTrigger');
+        
+        // دالة إنشاء توست أنيق (غير مزعج)
+        function showElegantToast(message) {
+            const toast = document.createElement('div');
+            toast.innerHTML = `<i class="fas fa-crown" style="margin-left: 8px;"></i> ${message} <i class="fas fa-crown" style="margin-right: 8px;"></i>`;
+            toast.style.position = 'fixed';
+            toast.style.bottom = '30px';
+            toast.style.left = '50%';
+            toast.style.transform = 'translateX(-50%)';
+            toast.style.backgroundColor = '#161e2c';
+            toast.style.color = '#f7eace';
+            toast.style.padding = '14px 26px';
+            toast.style.borderRadius = '70px';
+            toast.style.fontFamily = "'Tajawal', sans-serif";
+            toast.style.fontWeight = '600';
+            toast.style.fontSize = '0.95rem';
+            toast.style.boxShadow = '0 20px 35px -10px black, 0 0 0 1px #e4b363, 0 0 0 3px rgba(212,175,55,0.2)';
+            toast.style.backdropFilter = 'blur(16px)';
+            toast.style.zIndex = '10001';
+            toast.style.direction = 'rtl';
+            toast.style.textAlign = 'center';
+            toast.style.maxWidth = '90vw';
+            toast.style.whiteSpace = 'normal';
+            toast.style.wordBreak = 'break-word';
+            toast.style.lineHeight = '1.5';
+            toast.style.letterSpacing = '0.2px';
+            toast.style.border = '1px solid rgba(212,175,55,0.7)';
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.style.transition = 'opacity 0.5s ease';
+                toast.style.opacity = '0';
+                setTimeout(() => {
+                    if (toast && toast.remove) toast.remove();
+                }, 500);
+            }, 3300);
+        }
+
+        // خلق زخارف متطايرة (نور ونجوم)
+        function createFloatingBless() {
+            const icons = ['✨', '⭐', '🌟', '💫', '🕌', '🌙', '🤲', '🍃', '🌹'];
+            const randomIcon = icons[Math.floor(Math.random() * icons.length)];
+            const floatDiv = document.createElement('div');
+            floatDiv.className = 'floating-noor';
+            floatDiv.innerHTML = randomIcon;
+            floatDiv.style.left = Math.random() * window.innerWidth + 'px';
+            floatDiv.style.bottom = '-10px';
+            floatDiv.style.fontSize = (Math.random() * 20 + 14) + 'px';
+            floatDiv.style.opacity = '0.7';
+            floatDiv.style.filter = 'drop-shadow(0 0 4px gold)';
+            document.body.appendChild(floatDiv);
+            
+            setTimeout(() => {
+                if (floatDiv && floatDiv.remove) floatDiv.remove();
+            }, 2200);
+        }
+
+        // إطلاق التهاني مع تأثيرات خرافية
+        function launchBlessing() {
+            const randomIndex = Math.floor(Math.random() * spiritualMessages.length);
+            const msg = spiritualMessages[randomIndex];
+            showElegantToast(msg);
+            
+            // إطلاق 18-24 زخرفة متطايرة
+            const sparkCount = Math.floor(Math.random() * 15) + 18;
+            for (let i = 0; i < sparkCount; i++) {
+                setTimeout(() => createFloatingBless(), i * 55);
+            }
+            
+            // تأثير اهتزاز ناعم للزر
+            btn.style.transform = 'scale(0.97)';
+            setTimeout(() => {
+                btn.style.transform = 'scale(1)';
+            }, 120);
+        }
+
+        btn.addEventListener('click', launchBlessing);
+        
+        // تحية ترحيب فاخرة عند التحميل
+        setTimeout(() => {
+            const welcomeMsg = "🌙 تقبل الله طاعاتكم، عيد فطر مبارك عليكم، أعاده الله بالخير 🌙";
+            showElegantToast(welcomeMsg);
+            for (let i = 0; i < 12; i++) {
+                setTimeout(() => createFloatingBless(), i * 90);
+            }
+        }, 700);
+        
+        // رسالة في الكونسول فخرية
+        console.log("%c✨ عيد فطر مبارك | تحفة فنية روحية - تصميم حصري لا يضاهى ✨", "color:#e9bc6e; font-size:15px; font-weight:bold; font-family:'Tajawal'");
+    })();
+</script>
+</body>
+</html>
